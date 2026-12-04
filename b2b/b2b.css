@@ -17,6 +17,8 @@
 .b2b-alan input:focus,.b2b-alan textarea:focus,.b2b-arac input:focus{border-color:var(--b-ink);box-shadow:0 0 0 3px rgba(17,24,39,.08)}
 .b2b-alan textarea{resize:vertical;min-height:64px}
 
+.page__in:has(.b2b-ust){max-width:1100px}
+
 /* giriş */
 .b2b--giris{display:flex;justify-content:center;padding:24px 0 40px}
 .b2b-giris{width:100%;max-width:440px;background:#fff;border:1px solid var(--b-line);border-radius:8px;padding:36px 32px;box-shadow:0 10px 30px rgba(17,24,39,.08)}
@@ -33,7 +35,7 @@
 .b2b-ornek{display:inline-block;background:#FEF3C7;color:#92400E;font-weight:600;border-radius:2px;padding:1px 7px;font-size:12px}
 .b2b-cikis{background:none;border:1px solid var(--b-line);border-radius:var(--b-r);padding:9px 16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--b-ink2)!important;white-space:nowrap}
 .b2b-cikis:hover{border-color:var(--b-ink);color:var(--b-ink)!important}
-.b2b-arac{position:sticky;top:0;z-index:5;background:#fff;padding:16px 0 12px;margin-bottom:4px}
+.b2b-arac{padding:16px 0 12px;margin-bottom:4px}
 .b2b-cipler{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px 20px}
 .b2b-cipler>div{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%}
 .b2b-cipler>div::-webkit-scrollbar{display:none}
